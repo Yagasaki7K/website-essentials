@@ -275,7 +275,7 @@ export default function Home() {
 							<a href="/password">Password Generator</a>
 						</li>
 						<hr />
-						<p>v26.10</p>
+						<p>v26.12</p>
 						<p>Developed by Yagasaki7K.</p>
 					</ul>
 				</SidebarMenuDetails>

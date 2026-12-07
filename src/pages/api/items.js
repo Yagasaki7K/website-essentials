@@ -867,6 +867,14 @@ const items = [
         categories: "utility",
     },
     {
+        id: "anicraft",
+        name: "AniCraft",
+        img: "https://getartcraft.com/images/apps/anicraft/icon.webp",
+        url: "https://getartcraft.com/apps/anicraft",
+        corporation: "GetArtCraft",
+        categories: "utility",
+    },
+    {
         id: "anydesk",
         name: "AnyDesk",
         img: "/list/anydesk.png",
@@ -960,6 +968,14 @@ const items = [
         img: "/list/cpuz.png",
         url: "https://www.cpuid.com/softwares/cpu-z.html",
         corporation: "CPUID",
+        categories: "utility",
+    },
+    {
+        id: "craftanything",
+        name: "Craft Anything",
+        img: "https://getartcraft.com/images/apps/craft-anything/icon.webp",
+        url: "https://getartcraft.com/apps/craft-anything",
+        corporation: "GetArtCraft",
         categories: "utility",
     },
     {
@@ -1075,6 +1091,14 @@ const items = [
         categories: "utility",
     },
     {
+        id: "icue",
+        name: "iCUE Software",
+        img: "https://assets.corsair.com/image/upload/v1750715101/pages/icue/2025-update/08_Certified%20Builder%20PC/iCUE-logo_wo-padding.png",
+        url: "https://www.corsair.com/ww/en/s/icue",
+        corporation: "Corsair",
+        categories: "utility",
+    },
+    {
         id: "irfanview",
         name: "Irfanview",
         img: "/list/irfanview.png",
@@ -1160,6 +1184,14 @@ const items = [
         img: "/list/mailbird.png",
         url: "https://www.getmailbird.com/",
         corporation: "Mailbird",
+        categories: "utility",
+    },
+    {
+        id: "materialcraft",
+        name: "MaterialCraft",
+        img: "https://getartcraft.com/images/apps/materialcraft/icon.webp",
+        url: "https://getartcraft.com/apps/materialcraft",
+        corporation: "GetArtCraft",
         categories: "utility",
     },
     {
@@ -1299,6 +1331,14 @@ const items = [
         categories: "utility",
     },
     {
+        id: "rustyfiles",
+        name: "rustyfiles",
+        img: "https://www.rustyfiles.com/logo.svg",
+        url: "https://www.rustyfiles.com/",
+        corporation: "gelenmedya",
+        categories: "utility",
+    },
+    {
         id: "slimdrivers",
         name: "SlimDrivers",
         img: "/list/slimdrivers.png",
@@ -1339,6 +1379,14 @@ const items = [
         categories: "utility",
     },
     {
+        id: "texturecraft",
+        name: "TextureCraft",
+        img: "https://getartcraft.com/images/apps/texturecraft/icon.webp",
+        url: "https://getartcraft.com/apps/texturecraft",
+        corporation: "GetArtCraft",
+        categories: "utility",
+    },
+    {
         id: "translucent",
         name: "Translucent TB",
         img: "/list/translucent.png",
@@ -1374,7 +1422,7 @@ const items = [
         id: "vectorcraft",
         name: "VectorCraft",
         img: "https://getartcraft.com/images/apps/vectorcraft/icon.webp",
-        url: "https://www.vectorcraft.com/",
+        url: "https://getartcraft.com/apps/vectorcraft",
         corporation: "GetArtCraft",
         categories: "utility",
     },
@@ -1496,6 +1544,14 @@ const items = [
         img: "/list/rocketchat.png",
         url: "https://rocket.chat/",
         corporation: "rocket.chat",
+        categories: "communication",
+    },
+    {
+        id: "salinha",
+        name: "Salinha",
+        img: "https://salinha.live/inicio/img/logo-80.webp",
+        url: "https://salinha.live",
+        corporation: "Fystec",
         categories: "communication",
     },
     {

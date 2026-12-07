@@ -1,3 +1,14 @@
+# Dezembro | V26.12
+
+- Adicionado: AniCraft by GetArtCraft
+- Adicionado: TextureCraft by GetArtCraft
+- Adicionado: MaterialCraft by GetArtCraft
+- Adicionado: Craft Anything by GetArtCraft
+- Adicionado: Salinha by Fystec
+- Adicionado: iCUE Software by Corsair
+- Adicionado: rustyfiles by gelenmedya
+- Corrigido: Link do VectorCraft by GetArtCraft
+
 # Outubro | V26.10
 
 - Corrigido: Adobe CC de Development para Utility

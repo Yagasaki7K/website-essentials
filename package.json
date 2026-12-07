@@ -1,7 +1,7 @@
 {
 	"name": "essentials",
 	"description": "Essentials softwares for your computer",
-	"version": "25.07",
+	"version": "26.12",
 	"private": true,
 	"main": "electron/main.js",
 	"homepage": "https://github.com/Yagasaki7K/website-essentials",
