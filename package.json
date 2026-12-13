@@ -24,7 +24,7 @@
 		"clean": "rm -rf node_modules && bun install"
 	},
 	"dependencies": {
-		"caniuse-lite": "^1.0.30001832",
+		"caniuse-lite": "^1.0.30001833",
 		"concurrently": "^10.1.0",
 		"eslint-config-next": "^16.5.1",
 		"next": "^16.5.1",
