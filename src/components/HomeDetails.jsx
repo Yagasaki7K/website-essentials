@@ -21,6 +21,39 @@ const HomeDetails = styled.div`
                     font-size: 1.3rem;
                 }
             }
+
+            .emptyFavorites {
+                padding: 4rem 2rem;
+                text-align: center;
+                color: var(--gray-alt);
+
+                i {
+                    font-size: 3rem;
+                    color: var(--red);
+                }
+
+                h3 {
+                    margin: 1rem 0 0.5rem;
+                    color: var(--font);
+                }
+
+                button {
+                    margin-top: 1.5rem;
+                    padding: 0.75rem 1.5rem;
+                    border: none;
+                    border-radius: 999px;
+                    background: var(--purple);
+                    color: var(--white);
+                    font-weight: 600;
+                    cursor: pointer;
+                    transition: all 0.2s ease;
+
+                    &:hover {
+                        filter: brightness(1.1);
+                        transform: scale(1.03);
+                    }
+                }
+            }
         }
 
         .content-cards {
@@ -32,31 +65,8 @@ const HomeDetails = styled.div`
             justify-content: flex-start;
             gap: 3rem 5rem;
 
-            a {
-                width: 150px;
-                height: 200px;
-
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                justify-content: space-evenly;
-
-                background: var(--background);
-                box-shadow: 1px 3px 9px 0px rgba(0, 0, 0, 0.25);
-                border-radius: 12px;
-                text-decoration: none;
-                color: var(--font);
-
-                transition: all 0.3s ease;
-            }
-
-            a:hover {
-                transform: scale(1.03);
-                box-shadow: 2px 6px 18px 0px rgba(0, 0, 0, 0.35);
-            }
-
             .columnDetails {
-                width: 13rem;
+                width: 150px;
                 height: 200px;
 
                 justify-content: center;
@@ -92,6 +102,54 @@ const HomeDetails = styled.div`
                     cursor: pointer;
                     transition: transform 0.25s ease, box-shadow 0.25s ease;
                     transform-style: preserve-3d;
+
+                    .cardLink {
+                        width: 100%;
+                        height: 100%;
+                        padding: 1rem 0.5rem;
+
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: space-evenly;
+
+                        text-decoration: none;
+                        color: var(--font);
+                    }
+
+                    .favoriteButton {
+                        position: absolute;
+                        top: 0.5rem;
+                        right: 0.5rem;
+                        z-index: 3;
+
+                        width: 2rem;
+                        height: 2rem;
+                        display: grid;
+                        place-items: center;
+
+                        border: 1px solid var(--border);
+                        border-radius: 999px;
+                        background: var(--background);
+                        color: var(--gray-alt);
+                        cursor: pointer;
+                        transition: all 0.2s ease;
+
+                        i {
+                            font-size: 1rem;
+                            line-height: 1;
+                        }
+
+                        &:hover {
+                            color: var(--red);
+                            transform: scale(1.08);
+                        }
+
+                        &.active {
+                            color: var(--red);
+                            border-color: var(--red);
+                        }
+                    }
 
                     img {
                         border-radius: 50px;
