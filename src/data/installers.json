@@ -1,0 +1,412 @@
+{
+	"arc": {
+		"winget": "TheBrowserCompany.Arc"
+	},
+	"chrome": {
+		"winget": "Google.Chrome"
+	},
+	"chromium": {
+		"winget": "Hibbiki.Chromium",
+		"apt": "chromium-browser"
+	},
+	"microsoftedge": {
+		"winget": "Microsoft.Edge"
+	},
+	"firefoxdefault": {
+		"winget": "Mozilla.Firefox",
+		"apt": "firefox"
+	},
+	"opera": {
+		"winget": "Opera.Opera"
+	},
+	"operagx": {
+		"winget": "Opera.OperaGX"
+	},
+	"vivaldi": {
+		"winget": "Vivaldi.Vivaldi"
+	},
+	"tor": {
+		"winget": "TorProject.TorBrowser",
+		"apt": "torbrowser-launcher"
+	},
+	"zen": {
+		"winget": "Zen-Team.Zen-Browser"
+	},
+	"dropbox": {
+		"winget": "Dropbox.Dropbox",
+		"apt": "nautilus-dropbox"
+	},
+	"googledrive": {
+		"winget": "Google.GoogleDrive"
+	},
+	"mega": {
+		"winget": "Mega.MEGASync"
+	},
+	"onedrive": {
+		"winget": "Microsoft.OneDrive",
+		"apt": "onedrive"
+	},
+	"atom": {
+		"winget": "GitHub.Atom"
+	},
+	"audacity": {
+		"winget": "Audacity.Audacity",
+		"apt": "audacity"
+	},
+	"cursor": {
+		"winget": "Anysphere.Cursor"
+	},
+	"brackets": {
+		"winget": "Adobe.Brackets"
+	},
+	"bun": {
+		"winget": "Oven-sh.Bun"
+	},
+	"docker": {
+		"winget": "Docker.DockerDesktop"
+	},
+	"filezilla": {
+		"apt": "filezilla"
+	},
+	"gimp": {
+		"winget": "GIMP.GIMP",
+		"apt": "gimp"
+	},
+	"git": {
+		"winget": "Git.Git",
+		"apt": "git"
+	},
+	"github-desktop-windows": {
+		"winget": "GitHub.GitHubDesktop"
+	},
+	"inkscape": {
+		"winget": "Inkscape.Inkscape",
+		"apt": "inkscape"
+	},
+	"insomnia": {
+		"winget": "Insomnia.Insomnia"
+	},
+	"jetbrains": {
+		"winget": "JetBrains.Toolbox"
+	},
+	"netbeans": {
+		"winget": "FriendsOfApacheNetBeans.NetBeans"
+	},
+	"nodejs": {
+		"winget": "OpenJS.NodeJS.LTS",
+		"apt": "nodejs"
+	},
+	"notepad": {
+		"winget": "Notepad++.Notepad++"
+	},
+	"postman": {
+		"winget": "Postman.Postman"
+	},
+	"responsively": {
+		"winget": "Responsively.ResponsivelyApp"
+	},
+	"sublime": {
+		"winget": "SublimeHQ.SublimeText.4"
+	},
+	"trae": {
+		"winget": "ByteDance.Trae"
+	},
+	"visual-studio": {
+		"winget": "Microsoft.VisualStudioCode"
+	},
+	"zed-dev": {
+		"winget": "ZedIndustries.Zed"
+	},
+	"adobe": {
+		"winget": "Adobe.Acrobat.Reader.64-bit"
+	},
+	"amazon-kindle": {
+		"winget": "Amazon.Kindle"
+	},
+	"archisteamfarm": {
+		"winget": "JustArchiNET.ArchiSteamFarm"
+	},
+	"battlenet": {
+		"winget": "Blizzard.BattleNet"
+	},
+	"bluestacks": {
+		"winget": "BlueStack.BlueStacks"
+	},
+	"dolphin": {
+		"winget": "DolphinEmulator.Dolphin",
+		"apt": "dolphin-emu"
+	},
+	"epicgames": {
+		"winget": "EpicGames.EpicGamesLauncher"
+	},
+	"gog": {
+		"winget": "GOG.Galaxy"
+	},
+	"itunes": {
+		"winget": "Apple.iTunes"
+	},
+	"klite": {
+		"winget": "CodecGuide.K-LiteCodecPack.Standard"
+	},
+	"logitech": {
+		"winget": "Logitech.GHUB"
+	},
+	"mgba": {
+		"winget": "JeffreyPfau.mGBA",
+		"apt": "mgba-qt"
+	},
+	"obs": {
+		"winget": "OBSProject.OBSStudio",
+		"apt": "obs-studio"
+	},
+	"origin": {
+		"winget": "ElectronicArts.EADesktop"
+	},
+	"pcsx2": {
+		"winget": "PCSX2Team.PCSX2",
+		"apt": "pcsx2"
+	},
+	"spicetify": {
+		"winget": "Spicetify.Spicetify"
+	},
+	"spotify": {
+		"winget": "Spotify.Spotify"
+	},
+	"steam": {
+		"winget": "Valve.Steam",
+		"apt": "steam-installer"
+	},
+	"streamlabs": {
+		"winget": "Streamlabs.Streamlabs"
+	},
+	"uplay": {
+		"winget": "Ubisoft.Connect"
+	},
+	"vlcvideo": {
+		"winget": "VideoLAN.VLC",
+		"apt": "vlc"
+	},
+	"xivlauncher": {
+		"winget": "goatcorp.XIVLauncher"
+	},
+	"yuzu": {
+		"apt": "yuzu"
+	},
+	"1password-windows": {
+		"winget": "AgileBits.1Password"
+	},
+	"7zip": {
+		"winget": "7zip.7zip",
+		"apt": "7zip"
+	},
+	"adobecc": {
+		"winget": "Adobe.CreativeCloud"
+	},
+	"advancedsystemcare": {
+		"winget": "IObit.AdvancedSystemCare"
+	},
+	"anydesk": {
+		"winget": "AnyDesk.AnyDesk"
+	},
+	"artcraft": {
+		"winget": "ArtCraft.CraftLauncher"
+	},
+	"bitwarden-download": {
+		"winget": "Bitwarden.Bitwarden"
+	},
+	"cadcraft": {
+		"winget": "ArtCraft.CadCraft"
+	},
+	"ccleaner": {
+		"winget": "Piriform.CCleaner"
+	},
+	"cpuz": {
+		"winget": "CPUID.CPU-Z"
+	},
+	"craftanything": {
+		"winget": "ArtCraft.CraftAnything"
+	},
+	"deckcraft": {
+		"winget": "ArtCraft.DeckCraft"
+	},
+	"designcraft": {
+		"winget": "ArtCraft.DesignCraft"
+	},
+	"driverbooster": {
+		"winget": "IObit.DriverBooster"
+	},
+	"eartrumpet": {
+		"winget": "File-New-Project.EarTrumpet"
+	},
+	"effectcraft": {
+		"winget": "ArtCraft.EffectCraft"
+	},
+	"emclient": {
+		"winget": "eMClient.eMClient"
+	},
+	"figcraft": {
+		"winget": "ArtCraft.FigCraft"
+	},
+	"files": {
+		"winget": "FilesCommunity.Files"
+	},
+	"filmcraft": {
+		"winget": "ArtCraft.FilmCraft"
+	},
+	"gpuz": {
+		"winget": "TechPowerUp.GPU-Z"
+	},
+	"gridcraft": {
+		"winget": "ArtCraft.GridCraft"
+	},
+	"hp": {
+		"winget": "HP.SupportAssistant"
+	},
+	"icue": {
+		"winget": "Corsair.iCUE"
+	},
+	"irfanview": {
+		"winget": "IrfanSkiljan.IrfanView"
+	},
+	"kudu": {
+		"winget": "AdventDevelopmentInc.Kudu"
+	},
+	"lightcraft": {
+		"winget": "ArtCraft.LightCraft"
+	},
+	"malwarebytes": {
+		"winget": "Malwarebytes.Malwarebytes"
+	},
+	"malwarefighter": {
+		"winget": "IObit.MalwareFighter"
+	},
+	"pdfcraft": {
+		"winget": "ArtCraft.PdfCraft"
+	},
+	"lastpass": {
+		"winget": "LastPass.LastPass"
+	},
+	"libreoffice": {
+		"winget": "TheDocumentFoundation.LibreOffice",
+		"apt": "libreoffice"
+	},
+	"lightshot": {
+		"winget": "Skillbrains.Lightshot"
+	},
+	"mailbird": {
+		"winget": "Mailbird.Mailbird"
+	},
+	"materialcraft": {
+		"winget": "ArtCraft.MaterialCraft"
+	},
+	"modernflyouts": {
+		"winget": "ModernFlyouts.ModernFlyouts"
+	},
+	"msiafterburner": {
+		"winget": "Guru3D.Afterburner"
+	},
+	"notion": {
+		"winget": "Notion.Notion"
+	},
+	"notepads": {
+		"winget": "JackieLiu.NotepadsApp"
+	},
+	"photocraft": {
+		"winget": "ArtCraft.PhotoCraft"
+	},
+	"powertoys": {
+		"winget": "Microsoft.PowerToys"
+	},
+	"protonmail": {
+		"winget": "Proton.ProtonMail"
+	},
+	"razersynapse": {
+		"winget": "RazerInc.RazerInstaller.Synapse4"
+	},
+	"simplenotes": {
+		"winget": "Simnet.SimpleStickyNotes"
+	},
+	"soundcraft": {
+		"winget": "ArtCraft.SoundCraft"
+	},
+	"soundswitch": {
+		"winget": "AntoineAflalo.SoundSwitch"
+	},
+	"texturecraft": {
+		"winget": "ArtCraft.TextureCraft"
+	},
+	"translucent": {
+		"winget": "CharlesMilette.TranslucentTB"
+	},
+	"thunderbird": {
+		"winget": "Mozilla.Thunderbird",
+		"apt": "thunderbird"
+	},
+	"unetbootin": {
+		"winget": "unetbootin.unetbootin"
+	},
+	"ventoy": {
+		"winget": "Ventoy.Ventoy"
+	},
+	"vectorcraft": {
+		"winget": "ArtCraft.VectorCraft"
+	},
+	"visualc": {
+		"winget": "Microsoft.VCRedist.2015+.x64"
+	},
+	"virtualbox": {
+		"winget": "Oracle.VirtualBox",
+		"apt": "virtualbox"
+	},
+	"warp": {
+		"winget": "Cloudflare.Warp"
+	},
+	"wordcraft": {
+		"winget": "ArtCraft.WordCraft"
+	},
+	"wps": {
+		"winget": "Kingsoft.WPSOffice"
+	},
+	"winrar": {
+		"winget": "RARLab.WinRAR"
+	},
+	"uninstaller": {
+		"winget": "IObit.Uninstaller"
+	},
+	"discord": {
+		"winget": "Discord.Discord"
+	},
+	"franz": {
+		"winget": "StefanMalzner.Franz"
+	},
+	"hamachi": {
+		"winget": "LogMeIn.Hamachi"
+	},
+	"microsoft-teams": {
+		"winget": "Microsoft.Teams"
+	},
+	"rocket-chat": {
+		"winget": "RocketChat.RocketChat"
+	},
+	"signal": {
+		"winget": "OpenWhisperSystems.Signal"
+	},
+	"slack": {
+		"winget": "SlackTechnologies.Slack"
+	},
+	"teamspeak": {
+		"winget": "TeamSpeakSystems.TeamSpeakClient"
+	},
+	"teamviewer": {
+		"winget": "TeamViewer.TeamViewer"
+	},
+	"telegram": {
+		"winget": "Telegram.TelegramDesktop"
+	},
+	"vesktop": {
+		"winget": "Vencord.Vesktop"
+	},
+	"zoom": {
+		"winget": "Zoom.Zoom"
+	}
+}

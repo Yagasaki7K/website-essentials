@@ -1,5 +1,8 @@
 # Dezembro | V26.12
 
+- Adicionado: Sistema de favoritos salvo no navegador (localStorage), com filtro de favoritos na barra lateral
+- Adicionado: Página Batch Download para selecionar softwares e gerar instalador .cmd via winget no Windows
+- Adicionado: Geração de comando `sudo apt-get install` para os softwares selecionados no Linux
 - Adicionado: AniCraft by GetArtCraft
 - Adicionado: TextureCraft by GetArtCraft
 - Adicionado: MaterialCraft by GetArtCraft

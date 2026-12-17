@@ -1,49 +1,47 @@
 import { useRouter } from "next/router";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { toast } from "sonner";
 import HomeDetails from "@/components/HomeDetails";
 import NavigationDetails from "@/components/NavigationDetails";
 import SidebarMenuDetails from "@/components/SidebarMenuDetails";
 import itemsImported from "@/pages/api/items";
+import { useFavorites } from "@/utils/favorites";
 
 export default function Home() {
-	const [categories, setCategories] = useState("");
 	const [activeCategory, setActiveCategory] = useState("home");
-	const firstRender = itemsImported;
-	const [items, setItems] = useState(sortItemsById(firstRender));
-	const [filteredItems, setFilteredItems] = useState(firstRender);
+	const [searchQuery, setSearchQuery] = useState("");
+	const { favorites, isFavorite, toggleFavorite } = useFavorites();
+	const items = useMemo(() => [...itemsImported].sort((a, b) => a.id.localeCompare(b.id)), []);
 
-	function sortItemsById(items) {
-		return items.sort((a, b) => {
-			if (a.id < b.id) {
-				return -1;
-			}
-			if (a.id > b.id) {
-				return 1;
-			}
-			return 0;
+	const filteredItems = useMemo(() => {
+		const query = searchQuery.trim().toLowerCase();
+
+		return items.filter((item) => {
+			const matchesCategory =
+				activeCategory === "home" || (activeCategory === "favorites" ? favorites.includes(item.id) : item.categories?.includes(activeCategory));
+			const matchesSearch = query === "" || item.name?.toLowerCase().includes(query) || item.corporation?.toLowerCase().includes(query);
+
+			return matchesCategory && matchesSearch;
 		});
-	}
+	}, [activeCategory, favorites, items, searchQuery]);
 
 	function handleSearch(event) {
-		const query = event.target.value;
-
-		const filteredItemsBySearch = query !== "" ? items.filter((item) => item.name?.toLowerCase().includes(query.toLowerCase())) : firstRender;
-
-		setFilteredItems(filteredItemsBySearch);
+		setSearchQuery(event.target.value);
 	}
 
 	function getItemsFromSpecificArray(selectedCategories) {
-		setCategories(selectedCategories);
 		setActiveCategory(selectedCategories);
-		const itemsFilteredByCategory = selectedCategories !== "" ? firstRender.filter((item) => item.categories?.includes(selectedCategories)) : firstRender;
-
-		setFilteredItems(itemsFilteredByCategory);
 	}
 
 	function resetToHome() {
-		setCategories("");
 		setActiveCategory("home");
-		setFilteredItems(firstRender);
+		setSearchQuery("");
+	}
+
+	function handleToggleFavorite(item) {
+		const wasFavorite = isFavorite(item.id);
+		toggleFavorite(item.id);
+		toast.success(wasFavorite ? `${item.name} removed from favorites` : `${item.name} added to favorites`);
 	}
 
 	const router = useRouter();
@@ -186,7 +184,7 @@ export default function Home() {
 				</a>
 
 				<div className="search">
-					<input type="text" name="" id="" placeholder="Which software are you looking for?" onChange={handleSearch} />
+					<input type="text" placeholder="Which software are you looking for?" value={searchQuery} onChange={handleSearch} />
 				</div>
 
 				<div className="navItems">
@@ -205,6 +203,14 @@ export default function Home() {
 					<ul>
 						<li className={activeCategory === "home" ? "active" : ""} onClick={() => resetToHome()}>
 							<i className="uil uil-estate"></i> Home
+						</li>
+						<li
+							className={activeCategory === "favorites" ? "active" : ""}
+							onClick={() => {
+								getItemsFromSpecificArray("favorites");
+							}}
+						>
+							<i className="uil uil-heart"></i> Favorites{favorites.length > 0 ? ` (${favorites.length})` : ""}
 						</li>
 						<li
 							className={activeCategory === "backup" ? "active" : ""}
@@ -272,6 +278,9 @@ export default function Home() {
 						</li>
 						<hr />
 						<li className="page">
+							<a href="/download">Batch Download</a>
+						</li>
+						<li className="page">
 							<a href="/password">Password Generator</a>
 						</li>
 						<hr />
@@ -281,27 +290,48 @@ export default function Home() {
 				</SidebarMenuDetails>
 
 				<div className="content">
-					<div className="content-cards">
-						{filteredItems.map((item) => (
-							<a href={item.url} key={item.id} target="_blank">
-								<div className="columnDetails">
+					{activeCategory === "favorites" && filteredItems.length === 0 ? (
+						<div className="emptyFavorites">
+							<i className="uil uil-heart"></i>
+							<h3>No favorites yet</h3>
+							<p>Use the heart on a software card to save it here.</p>
+							<button type="button" onClick={resetToHome}>
+								Browse software
+							</button>
+						</div>
+					) : (
+						<div className="content-cards">
+							{filteredItems.map((item) => (
+								<div className="columnDetails" key={item.id}>
 									<div
 										className={`cardDetails ${enableAnimatedHover ? "animated-hover" : "static-hover"}`}
 										onMouseMove={enableAnimatedHover ? handleCardPointerMove : undefined}
 										onMouseLeave={enableAnimatedHover ? resetCardPointer : undefined}
 									>
-										<div className="cardGlow" aria-hidden="true">
-											<img src={item.img} alt="" />
-										</div>
-										<img src={item.img} className="item-image" width={64} height={64} alt={item.name} />
-										<h3>{item.name}</h3>
-										<h4>{item.corporation}</h4>
-										{item?.browser ? <img src={item?.browser} width={20} height={20} alt={item.name} /> : null}
+										<button
+											type="button"
+											className={`favoriteButton ${isFavorite(item.id) ? "active" : ""}`}
+											aria-label={isFavorite(item.id) ? `Remove ${item.name} from favorites` : `Add ${item.name} to favorites`}
+											aria-pressed={isFavorite(item.id)}
+											title={isFavorite(item.id) ? "Remove from favorites" : "Add to favorites"}
+											onClick={() => handleToggleFavorite(item)}
+										>
+											<i className="uil uil-heart"></i>
+										</button>
+										<a href={item.url} target="_blank" rel="noopener" className="cardLink">
+											<div className="cardGlow" aria-hidden="true">
+												<img src={item.img} alt="" />
+											</div>
+											<img src={item.img} className="item-image" width={64} height={64} alt={item.name} />
+											<h3>{item.name}</h3>
+											<h4>{item.corporation}</h4>
+											{item?.browser ? <img src={item?.browser} width={20} height={20} alt={item.name} /> : null}
+										</a>
 									</div>
 								</div>
-							</a>
-						))}
-					</div>
+							))}
+						</div>
+					)}
 				</div>
 			</div>
 		</HomeDetails>
