@@ -48,6 +48,14 @@ const items = [
         categories: "browser",
     },
     {
+        id: "madify",
+        name: "Madify",
+        img: "https://getmadify.github.io/images/icon.png",
+        url: "https://getmadify.github.io",
+        corporation: "madriztra",
+        categories: "browser",
+    },
+    {
         id: "opera",
         name: "Opera",
         img: "/list/opera.png",

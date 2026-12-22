@@ -35,6 +35,7 @@
 - [👀 Demo Website](#-demo-website)
 - [💻 Technologies](#-technologies)
 - [🚀 Features](#-features)
+- [✨ Recently added](#-recently-added)
 - [🚧 How to run](#-how-to-run)
 - [🐛 Issues](#-issues)
 - [🎉 Contributing](#-contributing)
@@ -57,6 +58,10 @@ This project was made using the follow technologies:
 # 🚀 Features
 
 Many people after formatting the computer forget about which software they have installed, which is the best browser to use, which text editor to encode that program or even which version of the operating system they find to install on another computer. Instead of jumping from site to site in search of this information, I developed essentials, a web tool that shows through list; Softwares that are useful for your computer and that no longer need to stay in your head, so you can worry about other things.
+
+# ✨ Recently added
+
+- [Madify](https://getmadify.github.io) — lightweight Windows browser with a native Rust shell over Microsoft WebView2 (Chromium), themes, encrypted DNS, ad and tracker blocking, and self-closing private tabs.
 
 # 🚧 How to run
 
