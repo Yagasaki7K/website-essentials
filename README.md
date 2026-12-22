@@ -61,6 +61,7 @@ Many people after formatting the computer forget about which software they have 
 
 # ✨ Recently added
 
+- [Klakk](https://tryklakk.com/en/windows/) — mechanical keyboard sounds through your headphones while typing in other Windows apps, for Windows 10/11 x64 and ARM64 outside S mode; 3-day trial, then US$6.99 once, and the current installer is unsigned.
 - [WinRust](https://github.com/HuhDept/WinRust) — Windows shell rebuilt in Rust: taskbar, File Explorer, file search and Task Manager, native, tiny and fast, with less bloat.
 - [Madify](https://getmadify.github.io) — lightweight Windows browser with a native Rust shell over Microsoft WebView2 (Chromium), themes, encrypted DNS, ad and tracker blocking, and self-closing private tabs.
 

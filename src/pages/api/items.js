@@ -1491,6 +1491,14 @@ const items = [
         categories: "utility",
     },
     {
+        id: "klakk",
+        name: "Klakk",
+        img: "https://tryklakk.com/assets/images/windows/klakk-general-en-1.4.4.png",
+        url: "https://tryklakk.com/en/windows/",
+        corporation: "Levin",
+        categories: "utility",
+    },
+    {
         id: "uninstaller",
         name: "Uninstaller",
         img: "/list/uninstaller.png",
