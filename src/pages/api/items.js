@@ -1483,6 +1483,14 @@ const items = [
         categories: "utility",
     },
     {
+        id: "winrust",
+        name: "WinRust",
+        img: "https://raw.githubusercontent.com/HuhDept/WinRust/main/assets/logo.svg",
+        url: "https://github.com/HuhDept/WinRust",
+        corporation: "HuhDept",
+        categories: "utility",
+    },
+    {
         id: "uninstaller",
         name: "Uninstaller",
         img: "/list/uninstaller.png",
