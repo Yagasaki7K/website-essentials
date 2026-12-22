@@ -11,6 +11,9 @@
 - Adicionado: iCUE Software by Corsair
 - Adicionado: rustyfiles by gelenmedya
 - Corrigido: Link do VectorCraft by GetArtCraft
+- Adicionado: Klakk
+- Adicionado: WinRust
+- Adicionado: Madify
 
 # Outubro | V26.10
 
