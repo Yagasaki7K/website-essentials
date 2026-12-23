@@ -544,6 +544,14 @@ const items = [
         categories: "entertainment",
     },
     {
+        id: "stencilcraft",
+        name: "StencilCraft",
+        img: "https://getartcraft.com/images/apps/stencilcraft/icon.webp",
+        url: "https://getartcraft.com/apps/stencilcraft",
+        corporation: "GetArtCraft",
+        categories: "utility",
+    },
+    {
         id: "streamlabs",
         name: "Streamlabs",
         img: "/list/streamlabs.png",

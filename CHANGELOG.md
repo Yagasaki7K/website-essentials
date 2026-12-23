@@ -14,6 +14,7 @@
 - Adicionado: Klakk
 - Adicionado: WinRust
 - Adicionado: Madify
+- Adicionado: StencilCraft by GetArtCraft
 
 # Outubro | V26.10
 
