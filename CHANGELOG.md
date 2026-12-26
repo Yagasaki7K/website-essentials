@@ -32,7 +32,7 @@
 - Adicionado: DeckCraft by GetArtCraft
 - Adicionado: CADCraft by GetArtCraft
 - Adicionado: GridCraft by GetArtCraft
-- Adicionado: Kudu — Free System Maintenance Suite
+- Adicionado: Kudu - Free System Maintenance Suite
 - Adicionado: Ambient Light for Youtube (Firefox Extension) by Wezelkrozum
 - Adicionado: Ambient Light for Youtube (Chrome Extension) by Wezelkrozum
 - Corrigido: Link do Discord
