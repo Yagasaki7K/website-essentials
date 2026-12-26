@@ -15,6 +15,7 @@
 - Adicionado: WinRust
 - Adicionado: Madify
 - Adicionado: StencilCraft by GetArtCraft
+- Adicionado: Smooth by fursonek
 
 # Outubro | V26.10
 
