@@ -1502,7 +1502,7 @@ const items = [
         id: "smooth",
         name: "Smooth",
         img: "https://github.com/fursonek.png",
-        url: "https://github.com/fursonek/smooth",
+        url: "https://github.com/fursonek/smooth/releases/tag/v0.5.0",
         corporation: "fursonek",
         categories: "utility",
     },
