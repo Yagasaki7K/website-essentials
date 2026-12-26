@@ -1499,6 +1499,14 @@ const items = [
         categories: "utility",
     },
     {
+        id: "smooth",
+        name: "Smooth",
+        img: "https://github.com/fursonek.png",
+        url: "https://github.com/fursonek/smooth",
+        corporation: "fursonek",
+        categories: "utility",
+    },
+    {
         id: "klakk",
         name: "Klakk",
         img: "https://tryklakk.com/assets/images/app-logo-96.webp",
