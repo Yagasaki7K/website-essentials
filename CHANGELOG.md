@@ -16,6 +16,7 @@
 - Adicionado: Madify
 - Adicionado: StencilCraft by GetArtCraft
 - Adicionado: Smooth by fursonek
+- Adicionado: ctrl by mojo.
 
 # Outubro | V26.10
 

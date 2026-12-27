@@ -1507,6 +1507,14 @@ const items = [
         categories: "utility",
     },
     {
+        id: "ctrl",
+        name: "ctrl",
+        img: "https://www.mojinho.com.br/_next/image?url=%2Fimg%2Fctrl%2Ficon.png&w=96&q=90&dpl=dpl_FtxfgmTnMn838HRX5icxoHEJiGyq",
+        url: "https://www.mojinho.com.br/loja/ctrl#obter",
+        corporation: "mojo.",
+        categories: "utility",
+    },
+    {
         id: "klakk",
         name: "Klakk",
         img: "https://tryklakk.com/assets/images/app-logo-96.webp",
