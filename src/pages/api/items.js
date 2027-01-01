@@ -48,6 +48,14 @@ const items = [
         categories: "browser",
     },
     {
+        id: "ladybird",
+        name: "Ladybird",
+        img: "https://raw.githubusercontent.com/LadybirdBrowser/ladybird/master/Base/res/ladybird/about-pages/logomark-bright.svg",
+        url: "https://ladybird.org/download/",
+        corporation: "Ladybird Browser Initiative",
+        categories: "browser",
+    },
+    {
         id: "madify",
         name: "Madify",
         img: "https://getmadify.github.io/images/icon.png",

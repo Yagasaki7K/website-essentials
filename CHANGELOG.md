@@ -17,6 +17,7 @@
 - Adicionado: StencilCraft by GetArtCraft
 - Adicionado: Smooth by fursonek
 - Adicionado: ctrl by mojo.
+- Adicionado: Ladybird
 
 # Outubro | V26.10
 
